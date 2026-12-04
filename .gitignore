@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+figure/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
